@@ -1,0 +1,22 @@
+﻿--- Hostels and their Caretakers ---
+Hostel: Kongu Men's Hostel (69ba23abe7abefbbf6e894b0)
+  Caretaker (from Hostel.caretakerId): Ravi Caretaker
+Hostel: Kongu Women's Hostel (69ba23ace7abefbbf6e894b2)
+  Caretaker (from Hostel.caretakerId): mownisha
+Hostel: Kongu International Hostel (69ba23ace7abefbbf6e894b4)
+  Caretaker (from Hostel.caretakerId): inbasree
+
+--- Caretakers and their Hostels ---
+Caretaker: Mownishaa Caretaker (69ba23ace7abefbbf6e894b6)
+  Hostel (from User.hostelId): 69ba23abe7abefbbf6e894b0
+Caretaker: Priya Caretaker (69ba23ace7abefbbf6e894b8)
+  Hostel (from User.hostelId): 69ba23ace7abefbbf6e894b2
+Caretaker: Ravi Caretaker (69ba23ace7abefbbf6e894ba)
+  Hostel (from User.hostelId): 69ba23ace7abefbbf6e894b4
+Caretaker: inbasree (69ba262439b74abc89642abb)
+  Hostel (from User.hostelId): NULL
+Caretaker: mownisha (69ba2bf254de468142839650)
+  Hostel (from User.hostelId): 69ba23ace7abefbbf6e894b2
+
+--- Students ---
+Student: Jeevashre (jeevashreg.23it@kongu.edu) -> Hostel: 69ba23ace7abefbbf6e894b2

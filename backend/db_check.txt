@@ -1,0 +1,7 @@
+--- Hostels ---
+Kongu Men's Hostel: 69ba23abe7abefbbf6e894b0 (Caretaker: 69ba23ace7abefbbf6e894ba)
+Kongu Women's Hostel: 69ba23ace7abefbbf6e894b2 (Caretaker: 69ba2bf254de468142839650)
+Kongu International Hostel: 69ba23ace7abefbbf6e894b4 (Caretaker: 69ba262439b74abc89642abb)
+
+--- Students ---
+- Jeevashre (jeevashreg.23it@kongu.edu) -> HostelID: 69ba23ace7abefbbf6e894b2

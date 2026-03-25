@@ -1,0 +1,47 @@
+version: '3.8'
+
+# NOTE: This is optional if using MongoDB Atlas (recommended)
+# To use local Docker MongoDB instead:
+#   1. Uncomment the 'mongodb' service below
+#   2. Update .env: MONGODB_URI=mongodb://root:password@localhost:27017/hostel_management?authSource=admin
+#   3. Run: docker-compose up -d mongodb
+
+services:
+  # Optional: Uncomment to use Docker MongoDB locally
+  # mongodb:
+  #   image: mongo:latest
+  #   container_name: hostel_mongodb
+  #   ports:
+  #     - "27017:27017"
+  #   environment:
+  #     MONGO_INITDB_ROOT_USERNAME: root
+  #     MONGO_INITDB_ROOT_PASSWORD: password
+  #     MONGO_INITDB_DATABASE: hostel_management
+  #   volumes:
+  #     - mongodb_data:/data/db
+  #   networks:
+  #     - hostel_network
+
+  # Uncomment to run backend in Docker
+  # backend:
+  #   build: ./backend
+  #   container_name: hostel_backend
+  #   ports:
+  #     - "5000:5000"
+  #   environment:
+  #     PORT: 5000
+  #     MONGODB_URI: mongodb://root:password@mongodb:27017/hostel_management?authSource=admin
+  #     JWT_SECRET: your_secret_key
+  #     JWT_EXPIRE: 7d
+  #     NODE_ENV: development
+  #   depends_on:
+  #     - mongodb
+  #   networks:
+  #     - hostel_network
+
+# volumes:
+#   mongodb_data:
+
+# networks:
+#   hostel_network:
+#     driver: bridge
